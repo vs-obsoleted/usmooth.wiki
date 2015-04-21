@@ -35,7 +35,7 @@
 2. __选中 Mesh 后使用 “定位物件” 可在编辑器的场景视图内定位并查看当前选中的物件__   
     ![tut7](images/usmooth_tutor_07.png?raw=true)  
 
-3. __当在编辑器的场景视图内选中物件时，usmooth 内所有对应的依赖项都会浅蓝色高亮显示__
+3. __当在编辑器的场景视图内选中物件时，usmooth 内所有对应的依赖项都会浅蓝色高亮显示__ (这个功能目前需要开启 Tools/usmooth 菜单下的 usmooth 窗口才能正常使用，哪位同学能告诉我如何在不打开窗口的情况下响应 selection change 事件就可以不需要这个窗口了)
     ![tut8](images/usmooth_tutor_08.png?raw=true)  
 
 4. __所有列表中的信息都是可排序的，在 Texture 一栏可查到每张贴图的实际内存开销__
