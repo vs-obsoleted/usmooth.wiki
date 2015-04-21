@@ -39,4 +39,9 @@
     ![tut9](images/usmooth_tutor_09.png?raw=true)
 
 
+## 更多信息
+
+- [这里](https://github.com/SeaSunOpenSource/usmooth) 是项目的初始页面，可以看到设计目标和功能列表。
+- [这里](https://github.com/SeaSunOpenSource/usmooth/milestones/0.2) 是后续 (v0.2) 的开发计划。
+- [这里](https://github.com/SeaSunOpenSource/usmooth/blob/master/release_notes.md) 是已经发布版本的 Release Notes。
 
