@@ -3,6 +3,9 @@
 
 ## Unity Editor 设置
 
+0. __在开始之前，需要确保已导入 GooldOldSockets 这个包，usmooth 依赖这个包在普通的 Unity 账号下正常工作__
+    ![gos](images/gos.png?raw=true)
+
 1. __把 usmooth_for_unity 目录复制到游戏工程的 Assets 目录下__  
     ![tut0](images/usmooth_tutor_00.png?raw=true)
       
